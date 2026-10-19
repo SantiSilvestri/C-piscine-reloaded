@@ -21,30 +21,3 @@ void	ft_foreach(int *tab, int length, void (*f)(int))
 		i++;
 	}
 }
-
-/* #include <stdio.h>
-
-void	print_int(int n)
-{
-	n = n * 2;
-	printf("%d , ", n);
-}
-
-int	main(void)
-{
-	int	tab[5] = {10, 20, 30, 40, 50};
-	int	i;
-
-	i = 0;
-	printf("Antes: ");
-	while (i < 5)
-	{
-		printf("%d , ", tab[i]);
-		i++;
-	}
-	
-	printf("\nDespues: ");
-	ft_foreach(tab, 5, print_int);
-	printf("\n");
-	return (0);
-} */

@@ -22,17 +22,3 @@ int	ft_recursive_factorial(int nb)
 	}
 	return (0);
 }
-/*
-
-// The program takes overflow into account,
-// which is why is limited to factorials up to 12.
-
-#include <stdio.h>
-
-int	main(void)
-{
-	int i = 5;
-.
-	printf("%d", ft_recursive_factorial(i));
-	return (0);
-} */

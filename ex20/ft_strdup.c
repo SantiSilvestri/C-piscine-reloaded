@@ -32,13 +32,3 @@ char	*ft_strdup(char *src)
 	dup[i] = '\0';
 	return (dup);
 }
-/* 
-#include <stdio.h>
-
-int	main(void)
-{
-	char	src[] = "Hello World";
-
-	printf("%s\n", src);
-	printf("%s\n", ft_strdup(src));
-} */

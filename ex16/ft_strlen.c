@@ -19,13 +19,3 @@ int	ft_strlen(char *str)
 		i++;
 	return (i);
 }
-
-/* #include <stdio.h>
-
-int	main(void)
-{
-	char str[] = "Hello ";
-
-	printf("%d", ft_strlen(str));
-	return (0);
-} */

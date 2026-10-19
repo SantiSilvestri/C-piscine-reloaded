@@ -25,22 +25,3 @@ int	ft_count_if(char **tab, int (*f)(char *))
 	}
 	return (count);
 }
-
-/* #include <stdio.h>
-
-int	is_not_empty(char *str)
-{
-	if (str[0] != '\0')
-		return (1);
-	return (0);
-}
-
-int	main(void)
-{
-	char *tab[] = {"Hello", "", "42", "World", "", 0};
-	int result;
-
-	result = ft_count_if(tab, is_not_empty);
-	printf("Number of non-empty strings: %d\n", result);
-	return (0);
-} */

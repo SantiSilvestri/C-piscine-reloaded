@@ -23,24 +23,3 @@ int	ft_strcmp(char *s1, char *s2)
 	}
 	return ((unsigned char)s1[i] - (unsigned char)s2[i]);
 }
-/* 
-#include <stdio.h>
-#include <string.h>
-
-int	main(void)
-{
-		char test1[] = { (char)200, '\0' };
-		char test2[] = { (char)50, '\0' };
-
-	char test1[] = "Hello";
-	char test2[] = "Hello";
-
-	printf("%s \n", test1);
-	printf("%s \n", test2);
-
-	ft_strcmp(test1, test2);
-	printf("%d ft \n ", (ft_strcmp(test1, test2)));
-	printf("%d --\n", (strcmp(test1, test2)));
-
-	return (0);
-} */

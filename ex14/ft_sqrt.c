@@ -23,14 +23,3 @@ int	ft_sqrt(int nb)
 		return (i);
 	return (0);
 }
-
-/* #include <stdio.h>
-
-int	main(void)
-{
-	int	i;
-
-	i = 81;
-	printf("%d", ft_sqrt(-1));
-	return (0);
-} */

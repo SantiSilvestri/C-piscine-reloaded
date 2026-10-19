@@ -33,24 +33,3 @@ int	*ft_range(int min, int max)
 	}
 	return (range);
 }
-
-/* #include <stdio.h>
-
-int	main(void)
-{
-	int min;
-	int max;
-	int i;
-	int *range;
-
-	min = 0;
-	max = 7;
-	i = 0;
-	range = ft_range(min, max);
-	while (i < (max - min))
-	{
-		printf("%d ", range[i]);
-		i++;
-	}
-	return (0);
-} */

@@ -30,18 +30,3 @@ int	ft_iterative_factorial(int nb)
 	}
 	return (0);
 }
-/* 
-
-// The program takes overflow into account,
-// which is why is limited to factorials up to 12.
-
-#include <stdio.h>
-
-int	main(void)
-{
-	int i;
-
-	i = 0;
-	printf("%d", ft_iterative_factorial(i));
-	return (0);
-} */
